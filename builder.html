@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- PUT A TITLE IN HERE -->
+    <title>EMO FROG BUILDER WINDOW</title>
+    <!-- PUT A DESCRIPTION IN HERE -->
+    <meta name="description" content="describe content of the page here...." />
+    <!-- LINK TO NORMALIZE (FOR CONSISTENCY) -->
+    <link rel="stylesheet" href="styles/normalize.css" />
+    <!-- LINK TO ANY FRAMEWORK STYLES HERE-->
+    
+    <!-- LINK TO YOUR STYLES -->
+    <link rel="stylesheet" href="styles/styles.css" />
+    <!-- LINK TO EXTERNAL JS LIBRARIES HERE -->
+    <!-- LINK TO YOUR JS HERE. NOTE THE DEFER ATTRIBUTE. -->
+    <script src="scripts/scripts.js" defer></script>
+  </head>
+  <body>
+    <!-- YOUR HTML GOES HERE -->
+    <!--header section starts here-->
+    <header> 
+      <nav class="navigation-bar">
+        <ul>
+          <li><a href= "about.html">about</a></li>
+          <li id="home"><a href= "index.html">emo frog</a></li>
+          <li><a href= "project.html">project</a></li>
+        </ul>
+      </nav>
+     </header>
+     <div id="default-frog"> <!---------------------------------------default frog goes here------------------------------------->
+        <img id="frog-base" src="images/1_base/1_base_green.png" class="default-emo-frog" alt="Green frog">
+        <img id="frog-pattern" src="images/2_skinpattern/2_skinpattern_EMPTY.png" class="default-emo-frog">
+        <img id="frog-hair" src="images/3_hair/3_hair_EMPTY.png" class="default-emo-frog">
+        <img id="frog-clothes" src="images/4_clothes/4_clothes_EMPTY.png" class="default-emo-frog">
+        <img id="frog-neck-accessory" src="images/5_neck_accessories/5_neck_EMPTY.png" class="default-emo-frog">
+        <img id="frog-nose-piercing" src="images/6_nose_piercing/6_nose_EMPTY.png" class="default-emo-frog">
+        <img id="frog-lip-piercing" src="images/7_lip_piercing/7_lip_EMPTY.png" class="default-emo-frog">
+        <img id="frog-tongue-piercing" src="images/8_tongue/8_tongue_EMPTY.png" class="default-emo-frog">
+        <img id="frog-dermal-piercing" src="images/9_dermal_piercing/9_dermal_EMPTY.png" class="default-emo-frog">
+        <img id="frog-eyelashes" src="images/10_eyelashes/10_lashes_EMPTY.png" class="default-emo-frog">
+     </div>
+     <div class="builder"> <!---------------------------------------wardrobe starts here--------------------------------------->
+       <nav class="wardrobe-nav">
+         <ul class="wardrobe-nav-list">
+           <li><a href="#skin-section">Skin</a></li>
+           <li><a href="#hair-section">Hair</a></li>
+           <li><a href="#clothes-section">Clothes</a></li>
+           <li><a href="#accessories-section">Accessories</a></li>
+         </ul>
+        </nav>
+      <div class="wardrobe-box">
+          <fieldset class="sub-sections" id="skin-section">
+            <legend>Skin colors</legend>
+           <ul class="style-category" id="skin-colors">
+              <li><label class="icon-option" for="pink-skin"><input type="radio" name="skin-color" id="pink-skin" aria-label="Pink skin" data-image="images/1_base/1_base_pink.png"><span class="skin-swatch" style="background-color: #f807ac;"></span></label></li>
+              <li><label class="icon-option" for="red-skin"><input type="radio" name="skin-color" id="red-skin" aria-label="Red skin" data-image="images/1_base/1_base_red.png"><span class="skin-swatch" style="background-color: #CF1C00;"></span></label></li>
+              <li><label class="icon-option" for="orange-skin"><input type="radio" name="skin-color" id="orange-skin" aria-label="Orange skin" data-image="images/1_base/1_base_orange.png"><span class="skin-swatch" style="background-color: #ff510C;"></span></label></li>
+              <li><label class="icon-option" for="yellow-skin"><input type="radio" name="skin-color" id="yellow-skin" aria-label="Yellow skin" data-image="images/1_base/1_base_yellow.png"><span class="skin-swatch" style="background-color: #fee742;"></span></label></li>
+              <li><label class="icon-option" for="green-skin"><input type="radio" name="skin-color" id="green-skin" aria-label="Green skin" data-image="images/1_base/1_base_green.png" checked><span class="skin-swatch" style="background-color: #abf808;"></span></label></li>
+              <li><label class="icon-option" for="blue-skin"><input type="radio" name="skin-color" id="blue-skin" aria-label="Blue skin" data-image="images/1_base/1_base_blue.png"><span class="skin-swatch" style="background-color: #00d3ff;"></span></label></li>
+              <li><label class="icon-option" for="purple-skin"><input type="radio" name="skin-color" id="purple-skin" aria-label="Purple skin" data-image="images/1_base/1_base_purple.png"><span class="skin-swatch" style="background-color: #9f68ee;"></span></label></li>
+            </ul>
+          </fieldset>
+          <fieldset class="sub-sections">
+            <legend>Skin patterns</legend>
+            <ul class="style-category" id="skin-patterns">
+              <li><label class="icon-option" for="pattern-none"><input type="radio" name="skin-pattern" id="pattern-none" data-image="images/2_skinpattern/2_skinpattern_EMPTY.png" checked><img src="images/2_skinpattern/2_skinpattern_EMPTY.png" alt="No pattern"></label></li>
+              <li><label class="icon-option" for="pattern-spots"><input type="radio" name="skin-pattern" id="pattern-spots" data-image="images/2_skinpattern/2_skinpattern_spots.png"><img src="images/Icons/2ispots.png" alt="Spots"></label></li>
+              <li><label class="icon-option" for="pattern-blobs"><input type="radio" name="skin-pattern" id="pattern-blobs" data-image="images/2_skinpattern/2_skinpattern_blobs.png"><img src="images/Icons/2iblobs.png" alt="Blobs"></label></li>
+              <li><label class="icon-option" for="pattern-stripes"><input type="radio" name="skin-pattern" id="pattern-stripes" data-image="images/2_skinpattern/2_skinpattern_stripes.png"><img src="images/Icons/2istripes.png" alt="Stripes"></label></li>
+            </ul>
+          </fieldset>
+          <fieldset class="sub-sections" id="hair-section">
+            <legend>Hair styles</legend>
+            <ul class="style-category" id="hair-styles">
+              <li><label class="icon-option" for="hair-none"><input type="radio" name="hair-style" id="hair-none" data-image="images/3_hair/3_hair_EMPTY.png" checked><img src="images/3_hair/3_hair_EMPTY.png" alt="No hair"></label></li>
+              <li><label class="icon-option" for="hair-mohawk"><input type="radio" name="hair-style" id="hair-mohawk" data-image="images/3_hair/3_hair_mohawkBlack.png"><img src="images/Icons/3imohawk.png" alt="Mohawk"></label></li>
+              <li><label class="icon-option" for="hair-side-swoop"><input type="radio" name="hair-style" id="hair-side-swoop" data-image="images/3_hair/3_hair_sideBlack.png"><img src="images/Icons/3iswoop.png" alt="Side swoop"></label></li>
+              <li><label class="icon-option" for="hair-messy"><input type="radio" name="hair-style" id="hair-messy" data-image="images/3_hair/3_hair_messyBlack.png"><img src="images/Icons/3imessy.png" alt="Messy hair"></label></li>
+            </ul>
+          </fieldset>
+          <!-- <fieldset class="sub-sections">
+            <legend>Hair colors</legend>
+            <ul class="style-category" id="hair-colors">
+              <li><label class="icon-option" for="hair-color-black"><input type="radio" name="hair-color" id="hair-color-black" checked><img src="images/3_hair/3_hair_mohawkBlack.png" alt="Black hair"></label></li>
+              <li><label class="icon-option" for="hair-color-yellow"><input type="radio" name="hair-color" id="hair-color-yellow"><img src="images/3_hair/3_hair_mohawkYellow.png" alt="Yellow hair"></label></li>
+              <li><label class="icon-option" for="hair-color-pink"><input type="radio" name="hair-color" id="hair-color-pink"><img src="images/3_hair/3_hair_mohawkPink.png" alt="Pink hair"></label></li>
+            </ul>
+          </fieldset>
+          -->
+          <fieldset class="sub-sections" id="clothes-section">
+            <legend>Clothes</legend>
+            <ul class="style-category" id="clothes">
+              <li><label class="icon-option" for="clothes-none"><input type="radio" name="clothes" id="clothes-none" data-image="images/4_clothes/4_clothes_EMPTY.png" checked><img src="images/4_clothes/4_clothes_EMPTY.png" alt="No clothes"></label></li>
+              <li><label class="icon-option" for="clothes-denim-jacket"><input type="radio" name="clothes" id="clothes-denim-jacket" data-image="images/4_clothes/4_clothes_denimJacket.png"><img src="images/Icons/4iclothes_denim.png" alt="Denim jacket"></label></li>
+              <li><label class="icon-option" for="clothes-leather-jacket"><input type="radio" name="clothes" id="clothes-leather-jacket" data-image="images/4_clothes/4_clothes_leatherJacket.png"><img src="images/Icons/4iclothes_leather.png" alt="Leather jacket"></label></li>
+              <li><label class="icon-option" for="clothes-skull-tee"><input type="radio" name="clothes" id="clothes-skull-tee" data-image="images/4_clothes/4_clothes_skullTee.png"><img src="images/Icons/4iclothes_skull.png" alt="Skull tee"></label></li>
+              <li><label class="icon-option" for="clothes-band-tee"><input type="radio" name="clothes" id="clothes-band-tee" data-image="images/4_clothes/4_clothes_bandTee.png"><img src="images/Icons/4iclothes_band.png" alt="Band tee"></label></li>
+            </ul>
+          </fieldset>
+          <fieldset class="sub-sections" id="accessories-section">
+            <legend>Neck accessories</legend>
+            <ul class="style-category" id="neck-accessories">
+              <li><label class="icon-option" for="neck-accessory-none"><input type="radio" name="neck-accessory" id="neck-accessory-none" data-image="images/5_neck_accessories/5_neck_EMPTY.png" checked><img src="images/5_neck_accessories/5_neck_EMPTY.png" alt="No neck accessory"></label></li>
+              <li><label class="icon-option" for="neck-accessory-tie"><input type="radio" name="neck-accessory" id="neck-accessory-tie" data-image="images/5_neck_accessories/5_neck_tie.png"><img src="images/Icons/5ineck_tie.png" alt="Tie"></label></li>
+              <li><label class="icon-option" for="neck-accessory-pendant-necklace"><input type="radio" name="neck-accessory" id="neck-accessory-pendant-necklace" data-image="images/5_neck_accessories/5_neck_pendant.png"><img src="images/Icons/5ineck_pendant.png" alt="Pendant necklace"></label></li>
+              <li><label class="icon-option" for="neck-accessory-chunky-necklace"><input type="radio" name="neck-accessory" id="neck-accessory-chunky-necklace" data-image="images/5_neck_accessories/5_neck_chunky.png"><img src="images/Icons/5ineck_chunky.png" alt="Chunky necklace"></label></li>
+            </ul>
+          </fieldset>
+          <fieldset class="sub-sections">
+            <legend>Nose piercings</legend>
+            <ul class="style-category" id="nose-piercings">
+              <li><label class="icon-option" for="nose-piercing-none"><input type="radio" name="nose-piercing" id="nose-piercing-none" data-image="images/6_nose_piercing/6_nose_EMPTY.png" checked><img src="images/6_nose_piercing/6_nose_EMPTY.png" alt="No nose piercing"></label></li>
+              <li><label class="icon-option" for="nose-piercing-hoop"><input type="radio" name="nose-piercing" id="nose-piercing-hoop" data-image="images/6_nose_piercing/6_nose_hoop.png"><img src="images/Icons/6inose_hoop.png" alt="Hoop nose piercing"></label></li>
+              <li><label class="icon-option" for="nose-piercing-ball"><input type="radio" name="nose-piercing" id="nose-piercing-ball" data-image="images/6_nose_piercing/6_nose_ball.png"><img src="images/Icons/6inose_ball.png" alt="Ball closure nose piercing"></label></li>
+              <li><label class="icon-option" for="nose-piercing-cone"><input type="radio" name="nose-piercing" id="nose-piercing-cone" data-image="images/6_nose_piercing/6_nose_spike.png"><img src="images/Icons/6inose_cone.png" alt="Cone nose piercing"></label></li>
+            </ul>
+          </fieldset>
+          <fieldset class="sub-sections">
+            <legend>Lip piercings</legend>
+            <ul class="style-category" id="lip-piercings">
+              <li><label class="icon-option" for="lip-piercing-none"><input type="radio" name="lip-piercing" id="lip-piercing-none" data-image="images/7_lip_piercing/7_lip_EMPTY.png" checked><img src="images/7_lip_piercing/7_lip_EMPTY.png" alt="No lip piercing"></label></li>
+              <li><label class="icon-option" for="lip-piercing-double-side"><input type="radio" name="lip-piercing" id="lip-piercing-double-side" data-image="images/7_lip_piercing/7_lip_side.png"><img src="images/Icons/7ilip_side.png" alt="Double side lip piercing"></label></li>
+              <li><label class="icon-option" for="lip-piercing-lower"><input type="radio" name="lip-piercing" id="lip-piercing-lower" data-image="images/7_lip_piercing/7_lip_hoop.png"><img src="images/Icons/7ilip_hoop.png" alt="Lower lip piercing"></label></li>
+              <li><label class="icon-option" for="lip-piercing-ball"><input type="radio" name="lip-piercing" id="lip-piercing-ball" data-image="images/7_lip_piercing/7_lip_ball.png"><img src="images/Icons/7ilip_ball.png" alt="Double ball closure lip piercing"></label></li>
+            </ul>
+          </fieldset>
+          <fieldset class="sub-sections">
+            <legend>Tongue</legend>
+            <ul class="style-category" id="tongue-piercings">
+              <li><label class="icon-option" for="tongue-piercing-none"><input type="radio" name="tongue" id="tongue-piercing-none" data-image="images/8_tongue/8_tongue_EMPTY.png" checked><img src="images/8_tongue/8_tongue_EMPTY.png" alt="No tongue piercing"></label></li>
+              <li><label class="icon-option" for="tongue-piercing-ball"><input type="radio" name="tongue" id="tongue-piercing-ball" data-image="images/8_tongue/8_tongue.png"><img src="images/Icons/8itongue.png" alt="Tongue piercing"></label></li>
+            </ul>
+          </fieldset>
+          <fieldset class="sub-sections">
+            <legend>Dermal Piercings</legend>
+            <ul class="style-category" id="dermal-piercings">
+              <li><label class="icon-option" for="dermal-none"><input type="radio" name="dermal-piercing" id="dermal-none" data-image="images/9_dermal_piercing/9_dermal_EMPTY.png" checked><img src="images/9_dermal_piercing/9_dermal_EMPTY.png" alt="No dermal piercing"></label></li>
+              <li><label class="icon-option" for="dermal-cone"><input type="radio" name="dermal-piercing" id="dermal-cone" data-image="images/9_dermal_piercing/9_dermal.png"><img src="images/Icons/9idermal.png" alt="Dermal piercing"></label></li>
+            </ul>
+          </fieldset>
+          <fieldset class="sub-sections">
+            <legend>Eyelashes</legend>
+            <ul class="style-category" id="eyelashes">
+              <li><label class="icon-option" for="eyelashes-none"><input type="radio" name="eyelashes" id="eyelashes-none" data-image="images/10_eyelashes/10_lashes_EMPTY.png" checked><img src="images/10_eyelashes/10_lashes_EMPTY.png" alt="No eyelashes"></label></li>
+              <li><label class="icon-option" for="eyelashes-droopy"><input type="radio" name="eyelashes" id="eyelashes-droopy" data-image="images/10_eyelashes/10_lashes_droopy.png"><img src="images/Icons/10ieye_droopy.png" alt="Droopy eyelashes"></label></li>
+              <li><label class="icon-option" for="eyelashes-spikey"><input type="radio" name="eyelashes" id="eyelashes-spikey" data-image="images/10_eyelashes/10_lashes_spikey.png"><img src="images/Icons/10ieye_spikey.png" alt="Spikey eyelashes"></label></li>
+            </ul>
+          </fieldset>
+      </div>
+      </div>
+      <button class="nextpage-button download-button" id="download-frog" type="button">Download frog</button>
+      <p class="download-status" id="download-status" role="status" aria-live="polite"></p>
+     </div>
+  </body>
+</html>

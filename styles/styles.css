@@ -36,7 +36,7 @@
 
 
 html{
-    
+
 }
 
 
@@ -46,7 +46,7 @@ body {
   line-height: 1.5;
   overflow-x: auto;
   background-color: var(--background-color); 
-  padding: 7rem; 
+  padding: 0 7rem; 
 }
 
 
@@ -56,10 +56,13 @@ header {
 
 nav {  
   padding: 1rem;
-  margin-top: 2rem;
-  margin-bottom: 2rem;
+  top: 0; 
   position: sticky; 
   background-color: var(--background-color);
+}
+
+.navigation-bar {
+  padding-block: 0.5rem;
 }
 
 nav ul {
@@ -94,13 +97,26 @@ nav ul a:hover {
 
 
 .frog-carousel-container{
-list-style: none;
-display: flex;
-gap: 1rem; 
-justify-content: center;
-overflow-x: auto;
-scroll-behavior: smooth;
-anchor-name: --carousel;
+    list-style: none;
+    display: flex;
+    gap: 0.35rem;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    padding: 0 2.5rem 0 0;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    anchor-name: --carousel;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 0.5rem;
+    margin: 0;
+}
+
+.frog-carousel-container li {
+    flex: 0 0 min(17rem, 100%);
+    min-width: 0;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
 }
 
 .frog-carousel-container::-webkit-scrollbar {
@@ -124,15 +140,326 @@ anchor-name: --carousel;
 
 .frog-carousel-container::scroll-button(left) {
     content: '🡄 ';
-     position-area: left center;
+    position-area: left center;
 }
 
 .frog-carousel-images{
-    width: 20rem;
-    height: auto; 
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
 }
 
 p {
-    font-size: 2em;
+    font-size: 3rem;
+    font-family: var(--body-font);
+    text-align: center;
+    color: var(--green);
+    letter-spacing: 0.2rem;
+    padding: 0rem;
+    margin-top: 1rem; 
+    margin-bottom: 1rem; 
 }
 
+.nextpage-button {
+    display: block;
+    width: fit-content;
+    margin: 1.5rem auto;
+    padding: 0.75rem 2rem;
+    border-radius: 0.75rem;
+    background-color: var(--fuchsia);
+    color: var(--white);
+    font-family: var(--heading-font);
+    text-decoration: none;
+    text-align: center;
+}
+
+.download-button {
+    border: 0;
+    cursor: pointer;
+    margin: 0.75rem auto;
+}
+
+.download-status {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.nextpage-button:hover,
+.nextpage-button:focus-visible {
+    background-color: var(--violet);
+}
+
+
+
+/* builder frog */
+.builder {
+    display: grid;
+    grid-template-columns: 11rem minmax(0, 1fr);
+    align-items: start;
+    gap: 0.5rem;
+    clear: both;
+    width: 100%;
+    max-width: 47rem;
+    margin-inline: auto;
+}
+
+#default-frog {
+    display: grid;
+    width: 100%;
+    margin-inline: auto;
+    margin-bottom: 1rem;
+    place-items: center;
+}
+
+.default-emo-frog{
+    grid-area: 1 / 1;
+    width: 18.5rem;
+    height: auto;
+    display: block;
+}
+
+.style-category{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin: 0;
+    padding: 0.25rem;
+}
+
+.wardrobe-nav {
+    display: flex;
+    justify-content: flex-start;
+    position: static;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    font-family: var(--body-font);
+}
+
+.wardrobe-nav-list {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.wardrobe-nav-list li {
+    width: 9.35rem;
+    height: 2.34rem;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    background-color: var(--violet);
+}
+
+.wardrobe-nav-list a {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    padding: 0.43rem 0.85rem;
+    font-size: 0.85em;
+    color: var(--white);
+    text-decoration: none;
+    text-align: center;
+}
+
+.wardrobe-nav-list a:hover,
+.wardrobe-nav-list a:focus-visible {
+    color: var(--yellow);
+}
+.wardrobe-content {
+  grid-column: 2;
+  width: 85%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.wardrobe-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  margin-inline: 0;
+  min-width: 0;
+  float: none;
+  height: 11.05rem;
+  max-height: 59.5vh;
+  padding: 0.85rem;
+  border: 2px solid var(--yellow);
+  border-radius: 0.75rem;
+  background-color: var(--black);
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+.wardrobe-box .sub-sections {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--yellow);
+  border-radius: 0.5rem;
+  color: var(--white);
+}
+
+.wardrobe-box legend {
+  color: var(--yellow);
+  font-family: var(--body-font);
+}
+
+.builder > .download-button,
+.builder > .download-status {
+    grid-column: 1 / -1;
+    justify-self: center;
+}
+
+.builder > .download-button {
+    margin: 1.25rem 0 0.5rem;
+}
+
+.icon-option {
+    position: relative;
+    display: inline-flex;
+    width: 3.5rem;
+    height: 3.5rem;
+    cursor: pointer;
+}
+
+.icon-option input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
+.icon-option img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border: 2px solid var(--white);
+    border-radius: 0.4rem;
+    background-color: var(--background-color);
+}
+
+.icon-option .skin-swatch {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 2px solid var(--white);
+    border-radius: 0.4rem;
+}
+
+.icon-option input:checked + img,
+.icon-option input:checked + .skin-swatch {
+    outline: 3px solid var(--yellow);
+    outline-offset: 2px;
+}
+
+.icon-option input:focus-visible + img,
+.icon-option input:focus-visible + .skin-swatch {
+    outline: 3px solid var(--fuchsia);
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 0 1rem 2rem;
+        overflow-x: hidden;
+        font-size: 1rem;
+    }
+
+    nav {
+        padding: 0.5rem 0;
+    }
+
+    nav ul a {
+        padding: 0.4rem 0.6rem;
+        letter-spacing: 0.05rem;
+    }
+
+    #home {
+        font-size: 1.7rem;
+        letter-spacing: 0.1rem;
+    }
+
+    p {
+        font-size: 1.75rem;
+        letter-spacing: 0.1rem;
+    }
+
+    .start-button {
+        width: fit-content;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    #default-frog {
+        margin-bottom: 1rem;
+    }
+
+    .default-emo-frog {
+        width: min(18.5rem, 80vw);
+    }
+
+    .builder {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.75rem;
+        max-width: 100%;
+    }
+
+    .wardrobe-nav {
+        grid-column: 1;
+    }
+
+    .wardrobe-nav-list {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.4rem;
+    }
+
+    .wardrobe-nav-list li {
+        width: auto;
+        min-width: 7rem;
+        height: 2.25rem;
+        flex: 1 1 7rem;
+    }
+
+    .wardrobe-nav-list a {
+        padding: 0.35rem 0.5rem;
+        font-size: 0.9rem;
+    }
+
+    .wardrobe-content {
+        grid-column: 1;
+        width: 100%;
+    }
+
+    .wardrobe-box {
+        width: 100%;
+        height: 11rem;
+        max-height: 45vh;
+        padding: 0.65rem;
+    }
+
+    .style-category {
+        gap: 0.5rem;
+    }
+
+    .icon-option {
+        width: 3rem;
+        height: 3rem;
+    }
+}
