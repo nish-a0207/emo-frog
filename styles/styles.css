@@ -13,13 +13,13 @@
 /*heading font*/
 @font-face {
     font-family: 'punk kid';
-    src: local('punk kid')
+    src: "fonts/punk_kid.ttf";
 }
 
 /*body font*/
 @font-face {
     font-family: 'ghostwriter';
-    src: local('GHOSTWRITER')
+    src: "fonts/ghostwriter.ttf"; 
 }
 
 :root{
