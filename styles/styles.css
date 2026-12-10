@@ -591,7 +591,7 @@ p {
     background-color: var(--fuchsia);
     color: var(--white);
     font-family: var(--body-font);
-    font-size: 1.15rem;
+    font-size: 1rem;
     line-height: 1.2;
     letter-spacing: 0.05rem;
     text-decoration: none;
